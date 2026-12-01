@@ -1,0 +1,11 @@
+# data (images are CC-BY-NC-ND, never commit them)
+raw/
+dataset/
+metadata.csv
+# training output (the final weights live in weights/)
+runs/
+*.cache
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

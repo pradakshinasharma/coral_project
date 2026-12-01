@@ -1,0 +1,7 @@
+ultralytics==8.4.224
+fathomnet
+pandas
+scikit-learn
+opencv-python
+matplotlib
+requests
